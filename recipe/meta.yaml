@@ -3,7 +3,7 @@
 
 package:
   name: r-chk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fbd1f9048e40bb24317d6b87cdb84627db816d3006c40ba0dd050d23acf87032
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
